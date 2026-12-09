@@ -18,9 +18,9 @@ Welcome to **Generation 4.0** of the Wakanda ecosystem. This repository represen
 ## ⚙️ Core Technologies
 Generation 4.0 introduces the **Afolabi Unified Framework (AUF)**:
 - **[Nara Engine](https://github.com/aevov/nara-engine)**: High-performance HTTQ execution.
-- **[QuantumFS](https://github.com/aevov/quantumfs)**: Decoupled state storage with io_uring.
+- **QuantumFS**: Decoupled state storage with io_uring. Its repository is not published, so it is named rather than linked.
 - **[Quantum Mesh SDK](https://github.com/aevov/quantum-mesh-sdk)**: Mesh-wide name and data connectivity.
-- **[Luci Browser](https://github.com/aevov/luci-browser)**: The native Web4 interface.
+- **[Lucia Browser](https://github.com/aevov/lucia-browser)**: The published Web4 browser interface, which is the community edition. The `luci-browser` repository named elsewhere in this estate is private and is not linked here.
 
 ## 🌊 Wave Context
 Generation 4.0 corresponds to **Wave 4** of the Afolabi Unified Framework ladder: Neuroresonance and the AUF quantum mesh (Web 4.0) — collective quantum intelligence through Kuramoto oscillator synchronization, with a native transport layer (HTTQ) instead of adapted classical protocols.
