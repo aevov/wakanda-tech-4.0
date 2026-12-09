@@ -22,11 +22,23 @@ Generation 4.0 introduces the **Afolabi Unified Framework (AUF)**:
 - **[Quantum Mesh SDK](https://github.com/aevov/quantum-mesh-sdk)**: Mesh-wide name and data connectivity.
 - **[Luci Browser](https://github.com/aevov/luci-browser)**: The native Web4 interface.
 
+## 🌊 Wave Context
+Generation 4.0 corresponds to **Wave 4** of the Afolabi Unified Framework ladder: Neuroresonance and the AUF quantum mesh (Web 4.0) — collective quantum intelligence through Kuramoto oscillator synchronization, with a native transport layer (HTTQ) instead of adapted classical protocols.
+
+Published theory records for this rung:
+- Quantum Mirror Theory — DOI [10.5281/zenodo.18407686](https://doi.org/10.5281/zenodo.18407686)
+- Resonance Physics (AFT wave classification framework) — DOI [10.5281/zenodo.18913463](https://doi.org/10.5281/zenodo.18913463)
+- Sentience Physics — DOI [10.5281/zenodo.19226422](https://doi.org/10.5281/zenodo.19226422)
+- Neuroresonance Theory (Wave 3.5 of AUF) — DOI [10.5281/zenodo.19228432](https://doi.org/10.5281/zenodo.19228432)
+
+The fourth wave of computing lineage is indexed in [alexandria-hub](https://github.com/aevov/alexandria-hub), and the full wave-ladder mapping — the waves of AI, the waves of the web, and the AUF internal ladder — is specified in the Quantum Web Standards repository: [WAVE-LADDER.md](https://github.com/aevov/quantum-web-standards/blob/main/WAVE-LADDER.md).
+
 ## 🚀 The Lineage
 - **Previous Generation**: [Wakanda Technologies 3.0](https://github.com/aevov/wakanda-tech-3.0) (Web3)
 - **Future Generation**: [Wakanda Technologies 5.0](https://github.com/aevov/wakanda-tech-5.0) (Web5)
+- **Quantum Web Specifications**: [quantum-web-standards](https://github.com/aevov/quantum-web-standards)
 
 ---
 
-© 2026 WPWakanda LLC / Babatope Jesse Afolabi. All Rights Reserved.
+© 2026 WPWakanda LLC / Babatope Afolabi. All Rights Reserved.
 Doing business globally since 2019.
