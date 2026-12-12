@@ -43,6 +43,7 @@ part of that condition set:
 
 | What | Where it is stated |
 |---|---|
+| The position those conditions formalise, stated as seven papers | [philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence) · [its Space](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence) · [dataset mirror](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers) |
 | The conditions, and what fails each one | [`delineations/02`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/02-lbm-qualification-conditions.md) · [`delineations/06`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/06-the-condition-set-is-not-substrate-neutral.md) |
 | Which of the three public senses of "phase lock" D-2 states | [`delineations/08`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/08-the-three-senses-of-phase-lock.md) |
 | The stage theories behind Wave 4, chapter by chapter | [auf-papers](https://github.com/aevov/auf-papers), with the DOIs listed above |
