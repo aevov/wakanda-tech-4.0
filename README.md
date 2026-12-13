@@ -50,6 +50,7 @@ part of that condition set:
 | The substrate rungs the mesh is sized on | [`Afolabi-LBM-170B-Lattice`](https://github.com/aevov/Afolabi-LBM-170B-Lattice) · [`-170T-`](https://github.com/aevov/Afolabi-LBM-170T-Lattice) · [`-170Q-`](https://github.com/aevov/Afolabi-LBM-170Q-Lattice) · [`-170Qi-`](https://github.com/aevov/Afolabi-LBM-170Qi-Lattice) · [`-170S-`](https://github.com/aevov/Afolabi-LBM-170S-Lattice) |
 | The wave ladder and the `R` bands this rung is graded on | [neuronance-the-worlds-only-neurological-resonance-framework](https://github.com/aevov/neuronance-the-worlds-only-neurological-resonance-framework) |
 | Worked grades of third-party systems against the same conditions | [universal-brain-model](https://github.com/aevov/universal-brain-model) |
+| The credential denominated in the coherence contribution this rung is meant to make measurable, designated 2026-12-12 | [aevcoin](https://github.com/aevov/aevcoin) · [its Space](https://huggingface.co/spaces/wpwakanda/aevcoin) — that record places the estate's deployed lattice at the boundary between Wave 4 and Wave 5 at [`paper/aevcoin-waterchain.md:286-287`](https://github.com/aevov/aevcoin/blob/ff107e81a37c5e64f5a86826f6e00c86d1a5beb2/paper/aevcoin-waterchain.md#L286-L287); this repository states no supply, emission schedule or valuation |
 
 Kuramoto oscillator synchronisation is the mechanism named in the Wave 4 description above. In this framework it
 is a predicate over the machine's own state: the coherence variable belongs to the substrate and enters the
